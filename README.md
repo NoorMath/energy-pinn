@@ -19,3 +19,20 @@ The code reproduces all figures and numerical experiments. Random seeds are fixe
    ```bash
    git clone https://github.com/NoorMath/energy-pinn.git
    cd energy-pinn
+
+2. (Optional) Create a virtual environment:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate      # Linux/Mac
+   venv\Scripts\activate         # Windows
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   
+5. Run the script:
+   ```bash
+   python pinn_oscillator_energy.py
+
+All figures will be generated and saved as PDF files.
+
