@@ -36,3 +36,6 @@ The code reproduces all figures and numerical experiments. Random seeds are fixe
 
 All figures will be generated and saved as PDF files.
 
+## Reproducibility
+The script uses fixed random seeds (torch.manual_seed(42), np.random.seed(42)) throughout.
+Running it on the same machine/PyTorch version should give bit‑identical results.
